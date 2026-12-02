@@ -28,7 +28,7 @@ export default async function HomePage() {
           <p className="mt-7 max-w-lg text-xs leading-5 text-stone-400">An independently maintained student chapter website, not an official university website.</p>
         </div>
         <div className="hidden min-h-[330px] items-center justify-center md:flex">
-          <div className="grid h-80 w-80 place-items-center rounded-[2rem] border border-[#D4A72C]/30 bg-gradient-to-br from-stone-800 to-black shadow-2xl"><div className="text-center"><Code2 size={100} className="mx-auto text-[#D4A72C]"/><p className="mt-5 text-2xl font-extrabold">Think Beyond.</p><p className="mt-2 text-sm text-stone-400">Create What's Next.</p></div></div>
+          <div className="grid h-80 w-80 place-items-center rounded-[2rem] border border-[#D4A72C]/30 bg-gradient-to-br from-stone-800 to-black shadow-2xl"><div className="text-center"><Code2 size={100} className="mx-auto text-[#D4A72C]"/><p className="mt-5 text-2xl font-extrabold">Think Beyond.</p><p className="mt-2 text-sm text-stone-400">Create What&apos;s Next.</p></div></div>
         </div>
       </div>
     </section>
@@ -45,6 +45,6 @@ export default async function HomePage() {
       <div className="mb-9 flex flex-wrap items-end justify-between gap-4"><div><p className="eyebrow">Member creativity</p><h2 className="mt-3 text-3xl font-extrabold">Featured projects</h2></div><Link href="/projects" className="inline-flex items-center gap-2 font-bold">Explore projects <ArrowRight size={17}/></Link></div>
       {projects?.length ? <div className="grid gap-5 md:grid-cols-3">{projects.map(project=><article key={project.id} className="card"><Laptop className="text-[#9A7110]"/><h3 className="mt-4 text-lg font-bold">{project.title}</h3><p className="mt-3 line-clamp-4 text-sm leading-6 text-stone-600">{project.description}</p>{project.category && <span className="mt-4 inline-block rounded-full bg-stone-100 px-3 py-1 text-xs font-semibold">{project.category}</span>}</article>)}</div> : <div className="rounded-xl border border-dashed border-stone-300 p-8 text-center text-stone-600">Member projects will be featured here.</div>}
     </section>
-    <section className="bg-[#111] px-5 py-20 text-center text-white"><div className="mx-auto max-w-2xl"><Lightbulb className="mx-auto mb-5 text-[#D4A72C]" size={34}/><p className="eyebrow">Your next chapter starts here</p><h2 className="mt-3 text-4xl font-black">Ready to build something?</h2><p className="mt-5 leading-7 text-stone-300">You don't need to be an expert to get involved. Bring your curiosity and learn alongside other students.</p><Link href="/contact" className="btn-primary mt-8">Send a membership inquiry <ArrowRight size={18}/></Link></div></section>
+    <section className="bg-[#111] px-5 py-20 text-center text-white"><div className="mx-auto max-w-2xl"><Lightbulb className="mx-auto mb-5 text-[#D4A72C]" size={34}/><p className="eyebrow">Your next chapter starts here</p><h2 className="mt-3 text-4xl font-black">Ready to build something?</h2><p className="mt-5 leading-7 text-stone-300">You don&apos;t need to be an expert to get involved. Bring your curiosity and learn alongside other students.</p><Link href="/contact" className="btn-primary mt-8">Send a membership inquiry <ArrowRight size={18}/></Link></div></section>
   </SiteShell>;
 }
